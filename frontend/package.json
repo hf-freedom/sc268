@@ -1,0 +1,19 @@
+{
+  "name": "restaurant-queue-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "serve": "vue-cli-service serve --port 3005",
+    "build": "vue-cli-service build",
+    "dev": "vite --port 3005"
+  },
+  "dependencies": {
+    "vue": "^3.3.4",
+    "axios": "^1.5.0",
+    "element-plus": "^2.3.14"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.3.4",
+    "vite": "^4.4.9"
+  }
+}
